@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <title>Aplikasi Pegunungan - Tentang</title>
+</head>
+<body>
+    <header>
+        <h1>Aplikasi Pegunungan</h1>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="about.html">Tentang</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="about-section">
+            <h2>Tentang Pegunungan</h2>
+            <p>Pegunungan adalah formasi alam yang terbentuk dari jutaan tahun geologi. Di Indonesia, ada ribuan pegunungan seperti Gunung Agung dan Gunung Rinjani yang menawarkan keindahan dan tantangan.</p>
+            <h3>Galeri Foto:</h3>
+            <div class="gallery">
+                <img src="https://source.unsplash.com/300x200/?mountain1" alt="Gunung 1">
+                <img src="https://source.unsplash.com/300x200/?mountain2" alt="Gunung 2">
+                <img src="https://source.unsplash.com/300x200/?mountain3" alt="Gunung 3">
+            </div>
+            <p>Ayo jelajahi dan pelajari lebih lanjut tentang keajaiban pegunungan!</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Aplikasi Pegunungan. Dibuat dengan cinta alam.</p>
+    </footer>
+    
+    <!-- Script untuk Service Worker -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+                .then(() => console.log('Service Worker terdaftar'))
+                .catch(error => console.error('Error: ', error));
+        }
+    </script>
+</body>
+</html>
