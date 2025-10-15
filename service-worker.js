@@ -1,32 +1,22 @@
-const CACHE_NAME = 'gunung-app-v1';
+const CACHE_NAME = 'app-cache-v1';
 const urlsToCache = [
     '/',
     '/index.html',
-    '/halaman2.html',
     '/about.html',
     '/style.css',
-    'https://source.unsplash.com/1200x600/?mountain'  // Cache gambar placeholder
-    // Tambahkan URL gambar lain jika diperlukan
+    'https://source.unsplash.com/800x400/?mountains'  // Cache gambar contoh
 ];
 
-self.addEventListener('install', function(event) {
+self.addEventListener('install', event => {
     event.waitUntil(
         caches.open(CACHE_NAME)
-            .then(function(cache) {
-                console.log('Opened cache');
-                return cache.addAll(urlsToCache);
-            })
+            .then(cache => cache.addAll(urlsToCache))
     );
 });
 
-self.addEventListener('fetch', function(event) {
+self.addEventListener('fetch', event => {
     event.respondWith(
         caches.match(event.request)
-            .then(function(response) {
-                if (response) {
-                    return response;
-                }
-                return fetch(event.request);
-            })
+            .then(response => response || fetch(event.request))
     );
 });

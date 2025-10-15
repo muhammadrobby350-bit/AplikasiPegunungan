@@ -1,20 +1,14 @@
 {
-    "name": "Aplikasi Gunung",
-    "short_name": "Gunung",
-    "description": "Aplikasi web untuk mengeksplorasi keindahan gunung dengan tema alam.",
+    "name": "Aplikasi Pegunungan",
+    "short_name": "Pegunungan",
     "start_url": "index.html",
-    "display": "standalone",  
-    "background_color": "#4CAF50",  
-    "theme_color": "#4CAF50",
+    "display": "standalone",
+    "background_color": "#228B22",
+    "theme_color": "#228B22",
     "icons": [
         {
-            "src": "https://source.unsplash.com/192x192/?mountain-icon",  
+            "src": "icon.png",
             "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "https://source.unsplash.com/512x512/?mountain-icon",
-            "sizes": "512x512",
             "type": "image/png"
         }
     ]

@@ -1,76 +1,69 @@
-/* Semua CSS sebelumnya tetap sama */
 body {
     font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f0f4f8;
-    color: #333;
-}
-
-.header {
-    background-image: url('https://source.unsplash.com/1920x1080/?mountain-background');
+    background-image: url('https://source.unsplash.com/1920x1080/?mountains'); /* Latar belakang gambar pegunungan */
     background-size: cover;
     background-position: center;
-    padding: 100px 20px;
+    color: #fff; /* Warna teks putih untuk kontras */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgba(0, 100, 0, 0.7); /* Hijau transparan untuk tema hutan */
+    padding: 10px;
     text-align: center;
-    color: white;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
 }
 
-.header h1 {
-    font-size: 2.5em;
+header h1 {
+    color: #FFD700; /* Warna emas untuk judul, seperti matahari terbit di pegunungan */
 }
 
-.btn {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #4CAF50;
-    color: white;
+nav a {
+    color: #fff;
     text-decoration: none;
-    border-radius: 5px;
-    margin: 10px;
-    transition: background-color 0.3s;
+    margin: 0 10px;
 }
 
-.btn:hover {
-    background-color: #45a049;
-}
-
-.content, .gallery {
+main {
     padding: 20px;
-    max-width: 1200px;
-    margin: auto;
+    text-align: center;
 }
 
-.image-gallery {
+.hero {
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.features ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.gallery {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
+    margin-top: 20px;
 }
 
-.image-gallery img {
-    width: 400px;
-    height: 300px;
-    object-fit: cover;
+.gallery img {
+    width: 300px;
+    height: 200px;
     border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
 }
 
 footer {
-    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
     padding: 10px;
-    background-color: #333;
-    color: white;
+    text-align: center;
     position: fixed;
     bottom: 0;
     width: 100%;
-}
-
-/* Media query untuk responsif */
-@media (max-width: 768px) {
-    .image-gallery img {
-        width: 100%;
-        height: auto;
-    }
 }

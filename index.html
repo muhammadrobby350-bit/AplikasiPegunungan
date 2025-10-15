@@ -1,47 +1,49 @@
 <!DOCTYPE html>
-<html lang="id" manifest="manifest.json">  <!-- Tambahan untuk manifest -->
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#4CAF50">  <!-- Warna tema untuk PWA -->
-    <link rel="manifest" href="manifest.json">  <!-- Link ke manifest -->
+    <meta name="theme-color" content="#228B22"> <!-- Warna tema hijau untuk pegunungan -->
+    <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="style.css">
-    <title>Gunung Indah - Halaman Utama</title>
+    <title>Aplikasi Pegunungan - Halaman Utama</title>
 </head>
 <body>
-    <header class="header">
-        <h1>Selamat Datang di Dunia Gunung</h1>
-        <p>Explore keindahan alam gunung yang menakjubkan. Rasakan petualangan di puncak-puncak tertinggi!</p>
-        <img src="https://source.unsplash.com/1200x600/?mountain" alt="Latar Belakang Gunung" class="header-img">
-        <a href="halaman2.html" class="btn">Lihat Galeri Gunung</a>
-        <a href="about.html" class="btn">Tentang Aplikasi</a>  <!-- Tambahan link ke about.html -->
+    <header>
+        <h1>Selamat Datang di Aplikasi Pegunungan</h1>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="about.html">Tentang</a>
+        </nav>
     </header>
-
+    
     <main>
-        <section class="content">
-            <h2>Tentang Gunung</h2>
-            <p>Gunung adalah simbol kekuatan alam yang menawarkan pemandangan indah, seperti hutan hijau, air terjun, dan salju abadi. Di halaman ini, kami menghias dengan gambar-gambar gunung untuk membuat pengalaman Anda lebih hidup.</p>
-            <div class="image-gallery">
-                <img src="https://source.unsplash.com/400x300/?mountain-forest" alt="Gunung Berhutan">
-                <img src="https://source.unsplash.com/400x300/?mountain-snow" alt="Gunung Salju">
-            </div>
+        <section class="hero">
+            <h2>Explore Keindahan Pegunungan Indonesia</h2>
+            <p>Pegunungan adalah salah satu karunia alam yang menakjubkan. Dari puncak Gunung Merapi hingga hutan hijau di Pegunungan Jayawijaya, rasakan petualangan yang tak terlupakan.</p>
+            <img src="https://source.unsplash.com/800x400/?mountains" alt="Pemandangan Pegunungan" class="hero-image">
+        </section>
+        
+        <section class="features">
+            <h3>Fitur Aplikasi:</h3>
+            <ul>
+                <li>Galeri foto pegunungan</li>
+                <li>Informasi fakta menarik</li>
+                <li>Petunjuk pendakian sederhana</li>
+            </ul>
         </section>
     </main>
-
+    
     <footer>
-        <p>&copy; 2023 Aplikasi Gunung. Dibuat dengan cinta alam.</p>
+        <p>&copy; 2023 Aplikasi Pegunungan. Dibuat dengan cinta alam.</p>
     </footer>
-
-    <script src="script.js"></script>  <!-- Script untuk service worker -->
+    
+    <!-- Script untuk Service Worker (untuk PWA) -->
     <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('service-worker.js')
-                .then(function(registration) {
-                    console.log('Service Worker terdaftar:', registration);
-                })
-                .catch(function(error) {
-                    console.log('Registrasi Service Worker gagal:', error);
-                });
+                .then(() => console.log('Service Worker terdaftar'))
+                .catch(error => console.error('Error: ', error));
         }
     </script>
 </body>
