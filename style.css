@@ -1,69 +1,76 @@
+/* Semua CSS sebelumnya tetap sama */
 body {
     font-family: Arial, sans-serif;
-    background-image: url('https://source.unsplash.com/1920x1080/?mountains'); /* Latar belakang gambar pegunungan */
-    background-size: cover;
-    background-position: center;
-    color: #fff; /* Warna teks putih untuk kontras */
     margin: 0;
     padding: 0;
+    background-color: #f0f4f8;
+    color: #333;
 }
 
-header {
-    background-color: rgba(0, 100, 0, 0.7); /* Hijau transparan untuk tema hutan */
-    padding: 10px;
+.header {
+    background-image: url('https://source.unsplash.com/1920x1080/?mountain-background');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
     text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
 }
 
-header h1 {
-    color: #FFD700; /* Warna emas untuk judul, seperti matahari terbit di pegunungan */
+.header h1 {
+    font-size: 2.5em;
 }
 
-nav a {
-    color: #fff;
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
     text-decoration: none;
-    margin: 0 10px;
+    border-radius: 5px;
+    margin: 10px;
+    transition: background-color 0.3s;
 }
 
-main {
+.btn:hover {
+    background-color: #45a049;
+}
+
+.content, .gallery {
     padding: 20px;
-    text-align: center;
+    max-width: 1200px;
+    margin: auto;
 }
 
-.hero {
-    margin-bottom: 20px;
-}
-
-.hero-image {
-    width: 100%;
-    max-width: 800px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-}
-
-.features ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-.gallery {
+.image-gallery {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
-    margin-top: 20px;
 }
 
-.gallery img {
-    width: 300px;
-    height: 200px;
+.image-gallery img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
     border-radius: 10px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 
 footer {
-    background-color: rgba(0, 0, 0, 0.7);
-    padding: 10px;
     text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
     position: fixed;
     bottom: 0;
     width: 100%;
+}
+
+/* Media query untuk responsif */
+@media (max-width: 768px) {
+    .image-gallery img {
+        width: 100%;
+        height: auto;
+    }
 }

@@ -3,44 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="manifest.json">  <!-- Link ke manifest -->
     <link rel="stylesheet" href="style.css">
-    <title>Aplikasi Pegunungan - Tentang</title>
+    <title>Gunung Indah - Tentang Kami</title>
 </head>
 <body>
-    <header>
-        <h1>Aplikasi Pegunungan</h1>
-        <nav>
-            <a href="index.html">Beranda</a> |
-            <a href="about.html">Tentang</a>
-        </nav>
+    <header class="header">
+        <h1>Tentang Aplikasi Gunung</h1>
+        <p>Aplikasi ini dirancang untuk mempromosikan keindahan gunung di Indonesia. Kami menghiasnya dengan gambar-gambar alam untuk memberikan pengalaman imersif.</p>
+        <a href="index.html" class="btn">Kembali ke Halaman Utama</a>
+        <a href="halaman2.html" class="btn">Lihat Galeri</a>
     </header>
-    
+
     <main>
-        <section class="about-section">
-            <h2>Tentang Pegunungan</h2>
-            <p>Pegunungan adalah formasi alam yang terbentuk dari jutaan tahun geologi. Di Indonesia, ada ribuan pegunungan seperti Gunung Agung dan Gunung Rinjani yang menawarkan keindahan dan tantangan.</p>
-            <h3>Galeri Foto:</h3>
-            <div class="gallery">
-                <img src="https://source.unsplash.com/300x200/?mountain1" alt="Gunung 1">
-                <img src="https://source.unsplash.com/300x200/?mountain2" alt="Gunung 2">
-                <img src="https://source.unsplash.com/300x200/?mountain3" alt="Gunung 3">
+        <section class="content">
+            <h2>Apa Itu Aplikasi Ini?</h2>
+            <p>Aplikasi Gunung adalah proyek sederhana yang menampilkan foto-foto gunung dari berbagai belahan dunia. Kami menggunakan teknologi PWA agar aplikasi bisa diinstal dan diakses secara offline. Tema utamanya adalah alam gunung, dengan hiasan seperti latar belakang hijau dan gambar pendakian.</p>
+            <p><strong>Fitur Utama:</strong></p>
+            <ul>
+                <li>Galeri gambar gunung.</li>
+                <li>Navigasi antar halaman.</li>
+                <li>Support offline melalui service worker.</li>
+            </ul>
+            <div class="image-gallery">
+                <img src="https://source.unsplash.com/400x300/?mountain-about" alt="Info tentang Gunung">
             </div>
-            <p>Ayo jelajahi dan pelajari lebih lanjut tentang keajaiban pegunungan!</p>
         </section>
     </main>
-    
+
     <footer>
-        <p>&copy; 2023 Aplikasi Pegunungan. Dibuat dengan cinta alam.</p>
+        <p>&copy; 2023 Aplikasi Gunung. Nikmati keindahan alam!</p>
     </footer>
-    
-    <!-- Script untuk Service Worker -->
-    <script>
-        if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('service-worker.js')
-                .then(() => console.log('Service Worker terdaftar'))
-                .catch(error => console.error('Error: ', error));
-        }
-    </script>
+
+    <script src="script.js"></script>
 </body>
 </html>
